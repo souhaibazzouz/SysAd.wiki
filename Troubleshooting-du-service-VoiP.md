@@ -8,9 +8,3 @@ comment troubleshooter le service en cas de défaillance (fichier de logs, outil
 * Vérifier que le contexte spécifié pour un utilisateur soit bien configuré.
 * En cas de problème lors de tests de fonctionnalités via les softphones, bien vérifier qu'il n'y a pas d'erreur syntaxique.
 * Après avoir créer un conteneur, il se peut que l'on n'arrive pas à connecter les softphones. La première réaction, pourrait être d'aller voir l'adresse IP du conteneur. Mais cela ne semble pas avoir d'incidence.  Une autre action serait de taper: `netstat -nap | grep asterisk` et voir si les ports qui sont en écoute sont bien les ports correspondants à docker ou encore taper: `docker run --name atseriskco -it -p 5060:5060 asteriskimg /bin/bash` pour "rentrer" dans le conteneur, vérifier les configurations et les connexions.
-
-
-
-
-## Sources
-Les liens vers nos ressources se trouvent tous dans ce [rapport](lien vers rapport??).
