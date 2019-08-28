@@ -50,7 +50,7 @@ sudo docker ps -a
 >>* [Configuration]()  
 >>* [Maintenance]()  
 >>* [Validation]()  
->>* [Troubleshooting]()  
+>>* [Troubleshooting](https://github.com/souhaib472/SysAd/wiki/Troubleshooting-du-service-VoiP)  
 
 
 
