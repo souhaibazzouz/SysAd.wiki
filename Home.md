@@ -7,6 +7,7 @@ Les services implémentées sont:
 >DNS
 >VoiP
 
+Souhaïb AZZOUZ
 
 ## Prérequis:
 >Ouvrir un terminal car toutes instructions écrites dans des `blocs` sont à coller dans le terminal avec les permissions sudo.
