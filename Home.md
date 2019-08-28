@@ -3,9 +3,9 @@
 Je suis étudiant en technologie de l'informatique à l'Ecole Pratiques des Hautes études commerciales et mon but est de mettre à disposition des services pour une entreprise.
 
 Les services implémentées sont: 
->WEB
->DNS
->VoiP
+>* WEB  
+>* DNS  
+>* VoiP
 
 Souhaïb AZZOUZ
 
