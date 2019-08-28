@@ -1,5 +1,5 @@
 >[Service DNS](https://github.com/souhaib472/SysAd/wiki/Service-DNS)
->>* [Installation]()  
+>>* [Installation](https://github.com/souhaib472/SysAd/wiki/Installation-du-service-DNS)  
 >>* [Configuration]()  
 >>* [Maintenance]()  
 >>* [Validation]()  
